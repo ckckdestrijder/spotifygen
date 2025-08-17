@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moodify - Pick a mood, get a playlist</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Moodify</h1>
+            <p class="tagline">Pick a mood. Get a Spotify playlist in one click.</p>
+        </header>
+        
+        <div class="mood-selector">
+            <h2>How are you feeling?</h2>
+            <div class="mood-buttons">
+                <button class="mood-btn" data-mood="happy">😊 Happy</button>
+                <button class="mood-btn" data-mood="sad">😢 Sad</button>
+                <button class="mood-btn" data-mood="focus">🧠 Focus</button>
+                <button class="mood-btn" data-mood="party">🎉 Party</button>
+                <button class="mood-btn" data-mood="workout">💪 Workout</button>
+            </div>
+        </div>
+        
+        <div class="login-prompt hidden">
+            <p>To create your playlist, please log in with Spotify:</p>
+            <button id="login-btn">Log in with Spotify</button>
+        </div>
+        
+        <div class="playlist-container hidden">
+            <h2>Your Generated Playlist</h2>
+            <div id="playlist-embed"></div>
+            <button id="save-btn">Save to My Spotify</button>
+        </div>
+        
+        <div class="loading hidden">
+            <div class="spinner"></div>
+            <p>Creating your perfect playlist...</p>
+        </div>
+    </div>
+    
+    <script src="static/script.js"></script>
+</body>
+</html>
